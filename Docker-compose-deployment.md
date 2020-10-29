@@ -1,0 +1,1 @@
+The root folder of the repo contains all docker-compose files (docker-compose*.yml). Here is a list of all of them and what's their purpose, for different deployment needs.
