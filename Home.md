@@ -7,6 +7,8 @@ Sample application to demonstrate Microservices. It has 2 flavors:
 The basic scenario can be run locally using docker-compose, and also deployed to a local Kubernetes cluster.
 **[More information will be added]**
 
+* [Docker Compose](https://github.com/halderp/MicroServiceApp/wiki/Docker-compose-deployment)
+
 ### Advanced
 The Advanced scenario can be run only in a Kubernetes cluster in Azure/AWS cloud
 **[More information will be added]**
