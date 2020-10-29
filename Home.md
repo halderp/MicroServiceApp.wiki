@@ -18,12 +18,12 @@ The architecture proposes a microservice oriented architecture implementation wi
 ![](https://github.com/halderp/MicroServiceApp/blob/main/pngs/Architecture.png)
 
 ## All applications and microservices
-| Microservice| Url:Port |Description |Swagger Page|
+| Microservice (Container)| Url:Port |Description |Swagger Page|
 | --- | --- |--- |--- |
 | Userservice | http://localhost:8000| User Service |http://localhost:8000/swagger/index.html |
 | Alerrtservice | http://localhost:8001 | Alert Service |http://localhost:8001/swagger/index.html |
 
-| Infrastructure| Url:Port |Description |
+| Infrastructure (Container)| Url:Port |Description |
 | --- | --- |--- |
 | mongodb| http://localhost:27017| mongodb |
 | redis cache| http://localhost:6379| redis cache |
