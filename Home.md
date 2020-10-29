@@ -18,6 +18,8 @@ The architecture proposes a microservice oriented architecture implementation wi
 ![](https://github.com/halderp/MicroServiceApp/blob/main/pngs/Architecture.png)
 
 ## All applications and microservices
+
+Each one below runs on a container to simulate a container based application. Real world application will have some container based services and some non-container based services
 | Microservice (Container)| Url:Port |Description |Swagger Page|
 | --- | --- |--- |--- |
 | Userservice | http://localhost:8000| User Service |http://localhost:8000/swagger/index.html |
