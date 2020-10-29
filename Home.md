@@ -1,6 +1,4 @@
 # Welcome to the MicroServiceApp wiki!
-***
-
 
 ## Getting Started
 ***
@@ -13,5 +11,6 @@ The basic scenario can be run locally using docker-compose, and also deployed to
 The Advanced scenario can be run only in a Kubernetes cluster in Azure/AWS cloud
 
 ## Architecture overview
+***
 The architecture proposes a microservice oriented architecture implementation with multiple autonomous microservices (each one owning its own data/db).
 ![](https://github.com/halderp/MicroServiceApp/blob/main/pngs/Architecture.png)
