@@ -7,4 +7,11 @@
 Sample application to demonstrate Microservices. It has 2 flavors:
 
 ### Basic
+The basic scenario can be run locally using docker-compose, and also deployed to a local Kubernetes cluster
+
 ### Advanced
+The Advanced scenario can be run only in a Kubernetes cluster in Azure/AWS cloud
+
+## Architecture overview
+The architecture proposes a microservice oriented architecture implementation with multiple autonomous microservices (each one owning its own data/db).
+![](https://github.com/halderp/MicroServiceApp/blob/main/pngs/Architecture.png)
