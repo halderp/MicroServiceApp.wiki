@@ -1,7 +1,6 @@
 # Welcome to the MicroServiceApp wiki!
 
 ## Getting Started
-***
 Sample application to demonstrate Microservices. It has 2 flavors:
 
 ### Basic
@@ -11,6 +10,16 @@ The basic scenario can be run locally using docker-compose, and also deployed to
 The Advanced scenario can be run only in a Kubernetes cluster in Azure/AWS cloud
 
 ## Architecture overview
-***
 The architecture proposes a microservice oriented architecture implementation with multiple autonomous microservices (each one owning its own data/db).
 ![](https://github.com/halderp/MicroServiceApp/blob/main/pngs/Architecture.png)
+
+## All applications and microservices
+| Microservice| Url:Port |Description |
+| --- | --- |--- |
+| Userservice | http://localhost:8000| User Service |
+| Alerrtservice | http://localhost:8001 | Alert Service |
+
+| Infrastructure| Url:Port |Description |
+| --- | --- |--- |
+| mongodb| http://localhost:27017| mongodb |
+| redis cache| http://localhost:6379| redis cache |
