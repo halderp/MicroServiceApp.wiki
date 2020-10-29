@@ -17,7 +17,7 @@ The architecture proposes a microservice oriented architecture implementation wi
 
 ## All applications and microservices
 | Microservice| Url:Port |Description |Swagger Page|
-| --- | --- |--- |
+| --- | --- |--- |--- |
 | Userservice | http://localhost:8000| User Service |http://localhost:8000/swagger/index.html |
 | Alerrtservice | http://localhost:8001 | Alert Service |http://localhost:8001/swagger/index.html |
 
