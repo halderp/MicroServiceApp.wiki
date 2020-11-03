@@ -8,6 +8,7 @@ The basic scenario can be run locally using docker-compose, and also deployed to
 **[More information will be added]**
 
 * [Docker Compose Local](https://github.com/halderp/MicroServiceApp/wiki/Docker-compose-deployment)
+* [Kubenetes Cluster Local](https://github.com/halderp/MicroServiceApp/wiki/Kubernetes-Cluster-Local)
 
 ### Advanced
 The Advanced scenario can be run only in a Kubernetes cluster in Azure/AWS cloud
