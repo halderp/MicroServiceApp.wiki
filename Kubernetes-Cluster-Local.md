@@ -20,3 +20,6 @@ Run these commands:
 1. `docker push phalder/alertsapi`
 
 If the images are successfully pushed ,it will be visible in the Docker hub web portal.
+
+## Setup Kubernetes Deployment and Services
+Make sure kubernetes is installed and configured in the system. This repo uses Docker for Windows . Enable Kubernetes for Docker for Windows from the Settings
