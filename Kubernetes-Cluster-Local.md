@@ -26,3 +26,10 @@ Make sure kubernetes is installed and configured in the system. This repo uses D
 
 * Run this command: `kubectl apply -f users-depl.yaml` or `kubectl rollout restart deployment [depl_name]`
 if there are no errors then the pod should be created.  This can be checked via "kubectl get deployments" command or "kubectl get pods" command
+
+* These commands may be useful for checking more details of the Deployment and Service
+> `kubectl get deployments` 
+> `kubectl get services` 
+> `kubectl get services` 
+> `kubectl describe deployments`
+> `kubectl describe service`
