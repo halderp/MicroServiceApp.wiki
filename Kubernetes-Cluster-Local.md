@@ -24,5 +24,5 @@ If the images are successfully pushed ,it will be visible in the Docker hub web 
 ## Setup Kubernetes Deployment and Services
 Make sure kubernetes is installed and configured in the system. This repo uses Docker for Windows . Enable Kubernetes for Docker for Windows from the Settings. From command line navigate to "deploy/k8s" folder. Kubernetes deployment files are created here.
 
-* Run this command: `kubectl apply -f users-depl.yaml`
+* Run this command: `kubectl apply -f users-depl.yaml` or `kubectl rollout restart deployment [depl_name]`
 if there are no errors then the pod should be created.  This can be checked via "kubectl get deployments" command or "kubectl get pods" command
