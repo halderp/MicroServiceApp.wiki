@@ -29,7 +29,12 @@ if there are no errors then the pod should be created.  This can be checked via 
 
 * These commands may be useful for checking more details of the Deployment and Service
 > `kubectl get deployments` 
+
 > `kubectl get services` 
+
 > `kubectl get services` 
+
 > `kubectl describe deployments`
+
 > `kubectl describe service`
+
