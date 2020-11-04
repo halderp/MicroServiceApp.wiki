@@ -44,3 +44,10 @@ if there are no errors then the pod should be created.  This can be checked via 
 
 > `kubectl describe service`
 
+These deployment can be validated by opening the swagger pages for these services (Note: the APIs will not work as the backend db services are not set up yet)
+
+| Microservice (POD)| Url:Port |Description |Swagger Page|
+| --- | --- |--- |--- |
+| Userservice | http://localhost:30007| User Service |http://localhost:30007/swagger/index.html |
+| Alerrtservice | http://localhost:30008| Alert Service |http://localhost:30008/swagger/index.html |
+
