@@ -22,12 +22,17 @@ Run these commands:
 If the images are successfully pushed ,it will be visible in the Docker hub web portal.
 
 ## Setup Kubernetes Deployment and Services
-Make sure kubernetes is installed and configured in the system. This repo uses Docker for Windows . Enable Kubernetes for Docker for Windows from the Settings. From command line navigate to "deploy/k8s" folder. Kubernetes deployment files are created here.
+Make sure kubernetes is installed and configured in the system. This repo uses Docker for Windows . Enable Kubernetes for Docker for Windows from the Settings. From command line navigate to "deploy/k8s/MicroServiceFolder" folder. Kubernetes deployment files are created here.
 
 * Run these commands: 
 
+### User Service
+> > `kubectl apply -f mongo.yaml` or `kubectl rollout restart deployment [depl_name for user]`
+> > `kubectl apply -f mongo-configmap.yaml` or `kubectl rollout restart deployment [depl_name for user]`
+> > `kubectl apply -f mongo-express.yaml` or `kubectl rollout restart deployment [depl_name for user]`
 > > `kubectl apply -f users-depl.yaml` or `kubectl rollout restart deployment [depl_name for user]`
 
+### Alert Service
 > > `kubectl apply -f alerts-depl.yaml` or `kubectl rollout restart deployment [depl_name for alerts]`
 
 
