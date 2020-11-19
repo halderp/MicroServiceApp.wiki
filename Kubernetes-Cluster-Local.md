@@ -21,7 +21,7 @@ This will use the docker compose and docker override files to create 2 images.
 * Once the image creation is successful, use docker push to push these images. 
 Run these commands: 
 1. `docker push phalder/userapi`
-1. `docker push phalder/alertsapi`kubectl get pods
+1. `docker push phalder/alertsapi`
 
 If the images are successfully pushed ,it will be visible in the Docker hub web portal.
 
