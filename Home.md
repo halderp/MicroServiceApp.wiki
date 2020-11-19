@@ -13,6 +13,7 @@ The basic scenario can be run locally using docker-compose, and also deployed to
 ### Advanced
 The Advanced scenario can be run only in a Kubernetes cluster in Azure/AWS cloud
 **[More information will be added]**
+- Developer Workflows : Pull only the microservice(s) which they are interested in and run the other services in cloud.
 
 ## Architecture overview
 The architecture proposes a microservice oriented architecture implementation with multiple autonomous microservices (each one owning its own data/db).
